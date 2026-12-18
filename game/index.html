@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dağ Savaşçısı</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="load">Dağlar yükleniyor…</div>
+<div id="err"></div>
+
+<div id="hud" hidden>
+  <div id="title">Dağ Savaşçısı<small id="place">Yaban</small></div>
+  <div id="stats"><b id="lvl">Seviye 1</b><div class="xp"><i id="xpb"></i></div><span id="yangHud">0 yang</span><br><span id="mode">3. şahıs</span></div>
+  <div id="help"><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> koş · <kbd>Shift</kbd> depar · <kbd>Space</kbd> zıpla / yüz<br><kbd>Sol tık</kbd> vur (3'lü kombo) · <kbd>E</kbd> yağmala / kart oyna · <kbd>I</kbd> envanter · <kbd>V</kbd> FP/TP · <kbd>1</kbd><kbd>2</kbd> iksir</div>
+  <div id="bars">
+    <div class="q"><span class="k">1</span><span id="q1"></span></div>
+    <div><div class="bar hp"><i id="hpb"></i><span id="hpt"></span></div><div class="bar st"><i id="stb"></i><span>Dayanıklılık</span></div></div>
+    <div class="q"><span class="k">2</span><span id="q2"></span></div>
+  </div>
+  <canvas id="map" width="180" height="180"></canvas>
+  <div id="prompt"></div>
+  <div id="toast"></div>
+  <div id="cross"></div>
+  <div id="float"></div>
+</div>
+<div id="hurt"></div>
+<div id="under"></div>
+
+<div id="inv" hidden>
+  <h2>Envanter</h2><button id="invX" aria-label="Kapat">×</button>
+  <h3>Ekipman</h3><div id="eq"></div>
+  <h3>Çanta</h3><div id="grid"></div>
+  <div id="yang"></div>
+  <div class="hint">Tıkla: kuşan / kullan · Sağ tık: sat · I: kapat</div>
+</div>
+<div id="tip"></div>
+
+<div id="cards" hidden></div>
+
+<div id="start" class="screen" hidden>
+  <div>
+    <h1>Dağ Savaşçısı</h1>
+    <p>Köyleri yağmala, canavarları biç, zirvelere koş.</p>
+    <button class="btn" id="playBtn">Oyuna Başla</button>
+  </div>
+</div>
+
+<div id="pause" class="screen" hidden>
+  <div>
+    <h1>Mola</h1>
+    <button class="btn" id="resumeBtn">Devam Et</button>
+    <button class="btn" id="fullBtn">Tam Ekran (F11)</button>
+    <button class="btn" id="newBtn">Yeni Oyun</button>
+    <button class="btn" id="quitBtn">Oyundan Çık</button>
+  </div>
+</div>
+
+<div id="dead" class="screen" hidden><div><h1>Yenildin</h1><p>En yakın köyde uyanacaksın…</p></div></div>
+
+<script src="vendor/three.min.js"></script>
+<script src="vendor/CopyShader.js"></script>
+<script src="vendor/LuminosityHighPassShader.js"></script>
+<script src="vendor/EffectComposer.js"></script>
+<script src="vendor/RenderPass.js"></script>
+<script src="vendor/ShaderPass.js"></script>
+<script src="vendor/UnrealBloomPass.js"></script>
+<script src="js/base.js"></script>
+<script src="js/world.js"></script>
+<script src="js/items.js"></script>
+<script src="js/hero.js"></script>
+<script src="js/monsters.js"></script>
+<script src="js/cards.js"></script>
+<script src="js/game.js"></script>
+</body>
+</html>
